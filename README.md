@@ -2,6 +2,8 @@
 
 Projeto desenvolvido para treinamento com integração frontend-backend em tempo real.
 
+https://github.com/user-attachments/assets/024bce73-e65a-419e-a392-5c56bea2b0bf
+
 ## 🛠️ Tecnologias
 
 - **Frontend:** React, HTML, CSS, JavaScript, Axios
